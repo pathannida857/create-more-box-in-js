@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(170, 197, 206);
+}
+.div1{
+    background-color: rgb(12, 164, 45);
+    width: 800px;
+    height: 400px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin: 30px;
+    padding:60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div2{
+    background-color: rgb(24, 172, 213);
+    width: 600px;
+    height: 150px;
+    border-radius: 20px;
+    border: 2px solid rgb(9, 67, 214);
+    padding:50px;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.div3{
+    background-color: rgb(251, 137, 213);
+    width: 450px;
+    height: 50px;
+    border-radius: 20px;
+    border: 2px solid rgb(9, 67, 214);
+    padding:25px;
+    margin: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: rgb(239, 44, 9);
+
+    
+}
